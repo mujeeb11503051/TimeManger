@@ -1,0 +1,85 @@
+## Build artifacts
+bin/
+obj/
+
+## Visual Studio IDE files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider IDE files (if using JetBrains Rider)
+.idea/
+*.sln.iml
+
+## ASP.NET / WPF / WinForms generated files
+Generated_Code/
+
+## NuGet packages
+*.nupkg
+# Uncomment below if using package restore
+# packages/
+
+## .NET Core / SDK specific
+project.lock.json
+project.assets.json
+*.deps.json
+*.runtimeconfig.json
+
+# Global Tools
+.dotnet/
+
+## Logs
+*.log
+
+## Database
+*.mdf
+*.ldf
+
+## Temporary files
+*.tmp
+*.bak
+*.swp
+*.orig
+
+## Windows image thumbnails
+Thumbs.db
+ehthumbs.db
+
+## Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+## Resharper
+_ReSharper*/
+*.DotSettings.user
+
+## Rider
+.idea/
+
+## Visual Studio Code
+.vscode/
+
+## Local config
+appsettings.Development.json
+appsettings.Local.json
+
+## Publish output
+publish/
+
+## Coverage and test result data
+TestResults/
+*.coverage
+*.coveragexml
+*.testsettings
+*.vsmdi
+*.psess
+*.vsp
+*.vspx
+*.sarif
+
+## Crash dumps
+*.dmp
